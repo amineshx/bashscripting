@@ -1,0 +1,5 @@
+Bash is a shell.
+A shell runs commands.
+You can save commands in a file.
+That file is a script.
+Scripts save time.

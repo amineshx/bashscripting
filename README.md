@@ -1,6 +1,6 @@
 # Bash scripting — Part 1: the basics
 
-Course workspace for the slides *"Bash scripting Part 1, the basics"* (slides 1–32).
+Course workspace for the slides *"Bash scripting Part 1, the basics"* (slides 1–73).
 Every concept from the slides has its own runnable, commented script.
 Each `PWN/` folder has the solutions to the hands-on exercises.
 
@@ -14,8 +14,25 @@ Each `PWN/` folder has the solutions to the hands-on exercises.
 │   └── PW3/
 ├── 04-arguments-redirection/   slides 25–32 $1 "$@" shift, streams, > >> 2>&1, pipes, here-docs, tee
 │   └── PW4/
-└── 05-real-scripts/            complete tools: backup, bulk-rename, sysinfo, receipt, config gen, path-info
+├── 05-arrays-tests/            slides 33–38 arrays, declare -A, mapfile, [[ ]], file/string/number tests
+│   └── PW5/                    (TP 5, slide 48)
+├── 06-regex/                   slides 39–46 =~, ERE building blocks, BASH_REMATCH, validation, grep -E / sed -E
+│   └── PW6/                    (TP 6, slide 47)
+├── 07-control-flow/            slides 49–54 if/elif, case, for, while/until, read loops, pipe trap, break
+│   └── PW7/
+├── 08-functions/               slides 56–59 functions, local, return vs echo, source a library
+│   └── PW8/
+├── 09-safer-scripts/           slides 61–66 set -euo pipefail, trap/mktemp, getopts, bash -x/-n, ShellCheck, Bats
+│   └── PW9/
+├── 10-putting-together/        slides 68–73 alias/function/script, common errors, recap
+│   └── PW10/                   final project: status.sh (+ status.bats)
+├── 11-real-scripts/            16 complete tools: backup, todo, password-gen, log-summary, organize-files, calc…
+└── 12-simple-scripts/          22 very short entry-level scripts + data/ files to read
 ```
+
+Folder numbers follow the order of the slides. On the slides, block 04
+(arrays, tests and regex) is split into `05-arrays-tests` and `06-regex`,
+so from there each folder is one ahead of its block number.
 
 ## How to read this workspace
 1. Open the `README.md` in a chapter folder: it has a table of files and a cheat sheet.

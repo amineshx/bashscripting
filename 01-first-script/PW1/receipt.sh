@@ -3,7 +3,7 @@
 #   names  -> %-12s  (12 chars, left aligned)
 #   prices -> %8.2f  (8 chars, 2 decimals, right aligned)
 # The total is typed by hand for now (the slide says we compute it later;
-# see 05-real-scripts/receipt-calc.sh for the computed version).
+# see 11-real-scripts/receipt-calc.sh for the computed version).
 
 line='----------------------'          # single quotes: nothing to expand
 
